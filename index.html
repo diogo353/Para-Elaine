@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4b0718">
+  <meta name="description" content="Uma experiência delicada, feita de palavras bonitas para Elaine.">
+  <title>Para Elaine — Um carinho em forma de experiência</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="backgroundMusic" src="musica/musica.mp3" preload="auto" loop></audio>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="ambient-grain" aria-hidden="true"></div>
+  <div class="petal-layer" id="petals" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ABERTURA -->
+  <section class="intro" id="intro">
+    <div class="intro-hearts" id="introHearts" aria-hidden="true"></div>
+
+    <div class="intro-stars" aria-hidden="true">
+      <i>✦</i><i>✧</i><i>·</i><i>✦</i>
+      <i>✧</i><i>·</i><i>✦</i><i>✧</i>
+      <i>·</i><i>✦</i><i>✧</i><i>·</i>
+    </div>
+
+    <div class="intro-frame" aria-hidden="true">
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <div class="intro-top">
+      <span>UMA HOMENAGEM ESPECIAL</span>
+      <span class="top-rule"></span>
+      <span>EDIÇÃO EXCLUSIVA · 2026</span>
+    </div>
+
+    <div class="intro-side-note">
+      UM GESTO DE CARINHO · UMA LEMBRANÇA PARA GUARDAR
+    </div>
+
+    <div class="intro-center">
+      <div class="intro-crown" aria-hidden="true">✦　❦　✦</div>
+
+      <div class="intro-seal" aria-hidden="true">
+        <span class="seal-orbit"></span>
+        <span class="seal-inner">E</span>
+        <i>✦</i>
+        <b>♡</b>
+        <em>✧</em>
+      </div>
+
+      <p class="intro-overline">COM TODO CARINHO, PARA</p>
+
+      <h1 class="intro-name">
+        Elaine<span class="name-period">.</span>
+      </h1>
+
+      <div class="intro-line">
+        <span></span><b>✦</b><span></span>
+      </div>
+
+      <p class="intro-message">
+        Existem pessoas que tornam o mundo mais bonito
+        <br class="desktop-only">
+        simplesmente por existirem. Hoje, este universo é seu.
+      </p>
+
+      <div class="enter-wrap">
+        <span class="button-halo" aria-hidden="true"></span>
+
+        <button
+          class="enter-button"
+          id="openSurprise"
+          type="button"
+          aria-label="Entrar neste pequeno universo e revelar a homenagem"
+        >
+          <span class="enter-button-text">
+            Entrar neste pequeno universo
+          </span>
+          <b aria-hidden="true">↗</b>
+        </button>
+
+        <span class="button-hint">
+          <i></i>
+          TOQUE AQUI PARA DESCOBRIR
+          <i></i>
+        </span>
+
+        <button
+          class="intro-heart-button"
+          id="introHeartButton"
+          type="button"
+          aria-label="Soltar uma chuva de corações"
+        >
+          ♡ <span>ENVIE UM CARINHO</span>
+        </button>
+      </div>
+
+      <p class="intro-signature">
+        PREPARADO COM <span>♥</span> POR <strong>DIOGO</strong>
+      </p>
+    </div>
+
+    <div class="intro-bottom">
+      <span>UMA EXPERIÊNCIA FEITA ESPECIALMENTE PARA VOCÊ</span>
+      <span>SEU MOMENTO COMEÇA COM UM TOQUE <b>↓</b></span>
+    </div>
+
+    <div class="intro-decor decor-left">❦</div>
+    <div class="intro-decor decor-right">✧</div>
+  </section>
+
+  <!-- SITE PRINCIPAL -->
+  <main id="experience" class="experience" inert>
+
+    <header class="site-header">
+      <a href="#inicio" class="monogram" aria-label="Início">
+        E<span>·</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <a href="#essencia">Essência</a>
+        <a href="#palavras">Palavras</a>
+        <a href="#versiculos">Luz</a>
+        <a href="#carta">Carta</a>
+      </nav>
+
+      <button
+        class="music-button"
+        id="musicToggle"
+        type="button"
+        aria-label="Pausar música"
+      >
+        <span class="sound-bars">
+          <i></i><i></i><i></i>
+        </span>
+        <span id="musicLabel">SOM</span>
+      </button>
+    </header>
+
+    <!-- 01 — APRESENTAÇÃO -->
+    <section class="portrait-section" id="inicio">
+      <div class="portrait-index">
+        CAPÍTULO 01 <span>·</span> UMA PRESENÇA ESPECIAL
+      </div>
+
+      <div class="portrait-content reveal">
+        <p class="script-intro">
+          Um nome, tantas coisas bonitas para dizer…
+        </p>
+
+        <h2 class="animated-name" data-name="Elaine Karine">
+          Elaine <i>Karine</i><span>♡</span>
+        </h2>
+
+        <div class="portrait-rule">
+          <span></span>
+          <small>UMA PESSOA QUE MERECE SER CELEBRADA</small>
+          <span></span>
+        </div>
+
+        <p class="portrait-copy">
+          Este espaço nasceu de uma ideia simples: reunir palavras
+          de carinho, bons desejos e lembretes para que você nunca
+          se esqueça de que sua existência tem valor.
+        </p>
+
+        <a
+          class="round-link"
+          href="#essencia"
+          aria-label="Conhecer a próxima seção"
+        >↓</a>
+      </div>
+
+      <div class="portrait-vertical">
+        ELAINE · FEITO COM CARINHO
+      </div>
+
+      <div class="portrait-number">01</div>
+    </section>
+
+    <!-- 02 — QUALIDADES -->
+    <section class="essence-section" id="essencia">
+      <div class="section-head reveal">
+        <span class="eyebrow">02 / UM MOSAICO DE QUALIDADES</span>
+        <h2>
+          O bonito em você<br>
+          <em>vai além do olhar.</em>
+        </h2>
+        <p>
+          Pequenas palavras para lembrar a beleza que existe na sua essência.
+        </p>
+      </div>
+
+      <div class="quality-grid">
+        <article class="quality-card quality-large reveal">
+          <span class="quality-number">01</span>
+          <span class="quality-symbol">✳</span>
+          <p class="quality-label">SUA ESSÊNCIA</p>
+          <h3>Autenticidade</h3>
+          <p>
+            Existe algo muito bonito em ser você mesma.
+            Sua individualidade não precisa ser comparada:
+            ela merece ser respeitada, cuidada e celebrada.
+          </p>
+          <span class="quality-word">única</span>
+        </article>
+
+        <article class="quality-card quality-rose reveal">
+          <span class="quality-number">02</span>
+          <span class="quality-symbol">❀</span>
+          <p class="quality-label">SEU CORAÇÃO</p>
+          <h3>Delicadeza</h3>
+          <p>
+            Que sua sensibilidade seja sempre tratada com carinho
+            e nunca confundida com fraqueza.
+          </p>
+        </article>
+
+        <article class="quality-card quality-dark reveal">
+          <span class="quality-number">03</span>
+          <span class="quality-symbol">✧</span>
+          <p class="quality-label">SUA CAMINHADA</p>
+          <h3>Força</h3>
+          <p>
+            Você merece reconhecer o quanto já caminhou.
+            Até os passos pequenos fazem parte de uma história de coragem.
+          </p>
+        </article>
+
+        <article class="quality-card quality-wide reveal">
+          <span class="quality-number">04</span>
+          <span class="quality-symbol">♡</span>
+          <p class="quality-label">SUA AMIZADE</p>
+          <h3>Uma presença que faz bem</h3>
+          <p>
+            Que a sua vida seja cercada por amizades sinceras,
+            conversas leves, respeito, reciprocidade e pessoas
+            que saibam valorizar a alegria de compartilhar momentos com você.
+          </p>
+          <span class="quality-word">preciosa</span>
+        </article>
+
+        <article class="quality-card quality-light reveal">
+          <span class="quality-number">05</span>
+          <span class="quality-symbol">☼</span>
+          <p class="quality-label">SEU BRILHO</p>
+          <h3>Luz própria</h3>
+          <p>
+            Não deixe que dias difíceis façam você esquecer
+            todas as possibilidades bonitas que ainda existem no seu caminho.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 — MENSAGENS -->
+    <section class="type-section" id="palavras">
+      <div class="type-bg-mark" aria-hidden="true">“</div>
+
+      <div class="type-content reveal">
+        <span class="eyebrow">
+          03 / PALAVRAS QUE EU GOSTARIA QUE VOCÊ GUARDASSE
+        </span>
+
+        <p class="type-pretitle">Uma frase de cada vez…</p>
+
+        <div class="typing-window">
+          <p id="typedMessage" aria-live="polite"></p>
+          <span class="typing-cursor"></span>
+        </div>
+
+        <div class="type-controls">
+          <span id="messageCounter">01 / 18</span>
+
+          <div class="message-actions">
+            <button id="copyMessage" type="button">
+              COPIAR FRASE ♡
+            </button>
+
+            <button id="nextMessage" type="button">
+              PRÓXIMA MENSAGEM <b>↗</b>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-footer">
+        LEIA SEM PRESSA. CADA PALAVRA FOI ESCOLHIDA COM CARINHO.
+      </div>
+    </section>
+
+    <!-- 04 — DESEJOS -->
+    <section class="constellation-section" id="desejos">
+      <div class="constellation-heading reveal">
+        <span class="eyebrow">04 / DESEJOS BONITOS PARA SUA VIDA</span>
+        <h2>
+          Que nunca lhe faltem<br>
+          <em>motivos para florescer.</em>
+        </h2>
+        <p>
+          Toque nos pequenos pontos de luz e descubra um desejo.
+        </p>
+      </div>
+
+      <div class="wish-universe">
+        <div class="wish-orbit orbit-one"></div>
+        <div class="wish-orbit orbit-two"></div>
+        <div class="wish-orbit orbit-three"></div>
+
+        <button
+          class="wish-star star-one"
+          data-title="Paz"
+          data-message="Que sua mente encontre descanso, que seu coração tenha tranquilidade e que você consiga respirar fundo mesmo quando a vida estiver corrida."
+        >✦<small>PAZ</small></button>
+
+        <button
+          class="wish-star star-two"
+          data-title="Sonhos"
+          data-message="Que você tenha coragem para desejar coisas grandes, paciência para construir cada etapa e alegria para reconhecer cada conquista."
+        >✧<small>SONHOS</small></button>
+
+        <button
+          class="wish-star star-three"
+          data-title="Amizade"
+          data-message="Que nunca faltem pessoas verdadeiras: aquelas que escutam, respeitam, torcem por você e permanecem com sinceridade."
+        >✦<small>AMIZADE</small></button>
+
+        <button
+          class="wish-star star-four"
+          data-title="Alegria"
+          data-message="Que a alegria visite seus dias nas coisas simples: uma música, uma boa notícia, uma conversa gostosa ou um motivo inesperado para sorrir."
+        >✧<small>ALEGRIA</small></button>
+
+        <button
+          class="wish-star star-five"
+          data-title="Coragem"
+          data-message="Que você se lembre de que não precisa ter tudo resolvido agora. Um passo de cada vez também é uma forma bonita de avançar."
+        >✦<small>CORAGEM</small></button>
+
+        <div class="universe-center">
+          <span>♡</span>
+          <small>PARA VOCÊ</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — FÉ -->
+    <section class="scripture-section" id="versiculos">
+      <div class="scripture-top">
+        <span>05 / PALAVRAS DE FÉ</span>
+        <span>LUZ PARA O CAMINHO</span>
+      </div>
+
+      <div class="scripture-heading reveal">
+        <span class="eyebrow">
+          UM POUCO DE ESPERANÇA EM FORMA DE VERSÍCULO
+        </span>
+        <h2>
+          Que Deus cuide<br>
+          <em>de cada passo seu.</em>
+        </h2>
+        <p>
+          Pequenas passagens para inspirar fé, serenidade e esperança.
+        </p>
+      </div>
+
+      <div class="verse-list">
+        <article class="verse-card reveal">
+          <span class="verse-index">01</span>
+          <span class="verse-icon">✧</span>
+          <blockquote>“O Senhor te abençoe e te guarde.”</blockquote>
+          <cite>NÚMEROS 6:24</cite>
+          <p>Um desejo de proteção, cuidado e bênçãos sobre sua vida.</p>
+        </article>
+
+        <article class="verse-card verse-featured reveal">
+          <span class="verse-index">02</span>
+          <span class="verse-icon">☼</span>
+          <blockquote>“Tudo tem o seu tempo determinado.”</blockquote>
+          <cite>ECLESIASTES 3:1</cite>
+          <p>
+            Que você respeite seu próprio tempo e confie que cada fase
+            pode ensinar algo precioso.
+          </p>
+        </article>
+
+        <article class="verse-card reveal">
+          <span class="verse-index">03</span>
+          <span class="verse-icon">♡</span>
+          <blockquote>“O amor é paciente, o amor é bondoso.”</blockquote>
+          <cite>1 CORÍNTIOS 13:4</cite>
+          <p>
+            Que a bondade seja companhia constante nas suas relações
+            e na maneira como você se trata.
+          </p>
+        </article>
+
+        <article class="verse-card reveal">
+          <span class="verse-index">04</span>
+          <span class="verse-icon">✦</span>
+          <blockquote>“Não temas, porque eu sou contigo.”</blockquote>
+          <cite>ISAÍAS 41:10</cite>
+          <p>
+            Um lembrete de fé para os dias em que você precisar
+            de força e coragem.
+          </p>
+        </article>
+      </div>
+
+      <p class="verse-note">
+        Os trechos são apresentados de forma breve; confira a redação
+        completa na tradução bíblica de sua preferência.
+      </p>
+    </section>
+
+    <!-- 06 — BILHETES -->
+    <section class="notes-section" id="bilhetes">
+      <div class="notes-heading reveal">
+        <span class="eyebrow">06 / BILHETES PARA GUARDAR</span>
+        <h2>
+          Pequenos lembretes,<br>
+          <em>grandes carinhos.</em>
+        </h2>
+        <p>
+          Abra cada envelope. Tem uma palavra bonita esperando por você.
+        </p>
+      </div>
+
+      <div class="envelope-grid">
+        <button
+          class="envelope reveal"
+          data-title="Você é importante"
+          data-message="Nunca pense que precisa fazer algo extraordinário para merecer carinho. Sua existência, sua história e sua maneira de ser já têm valor."
+        >
+          <span class="envelope-stamp">♡</span>
+          <span class="envelope-icon">✉</span>
+          <strong>Um lembrete</strong>
+          <small>ABRIR BILHETE</small>
+        </button>
+
+        <button
+          class="envelope reveal"
+          data-title="Vá no seu tempo"
+          data-message="Você não está atrasada. Não compare seus bastidores com a vitrine de ninguém. Sua caminhada tem ritmo próprio e merece respeito."
+        >
+          <span class="envelope-stamp">✧</span>
+          <span class="envelope-icon">✉</span>
+          <strong>Para os dias corridos</strong>
+          <small>ABRIR BILHETE</small>
+        </button>
+
+        <button
+          class="envelope reveal"
+          data-title="Você merece reciprocidade"
+          data-message="Que você encontre pessoas que também cuidem, escutem, respeitem e façam questão. Carinho bonito é aquele que não precisa ser implorado."
+        >
+          <span class="envelope-stamp">❀</span>
+          <span class="envelope-icon">✉</span>
+          <strong>Sobre amizade</strong>
+          <small>ABRIR BILHETE</small>
+        </button>
+
+        <button
+          class="envelope reveal"
+          data-title="Continue florescendo"
+          data-message="Mesmo quando o caminho parecer lento, continue acreditando nas coisas boas que pode construir. Ainda há muitos capítulos bonitos esperando por você."
+        >
+          <span class="envelope-stamp">☼</span>
+          <span class="envelope-icon">✉</span>
+          <strong>Um desejo</strong>
+          <small>ABRIR BILHETE</small>
+        </button>
+      </div>
+    </section>
+
+    <!-- 07 — CARTA -->
+    <section class="letter-section" id="carta">
+      <div class="letter-frame reveal">
+        <div class="letter-topline">
+          <span>07 / UMA CARTA PARA VOCÊ</span>
+          <span>COM CARINHO</span>
+        </div>
+
+        <div class="letter-flower" aria-hidden="true">❀</div>
+
+        <h2>Querida <em>Elaine,</em></h2>
+
+        <p class="letter-subtitle">
+          Algumas palavras merecem ser lidas devagar.
+        </p>
+
+        <div class="letter-paper">
+          <p
+            id="letterText"
+            data-text="Elaine, preparei este cantinho porque acredito que pessoas especiais também merecem ouvir coisas bonitas. Quero que você se lembre da sua importância, da sua capacidade de recomeçar e de todas as possibilidades que ainda podem florescer na sua vida.\n\nQue você nunca perca a vontade de sonhar, que encontre serenidade para atravessar os dias difíceis e que esteja sempre cercada por pessoas que respeitem seu coração. Que sua amizade seja valorizada, que suas conquistas sejam celebradas e que você tenha orgulho da pessoa que está se tornando.\n\nNão se esqueça: você merece gentileza, respeito, paz, alegria e reciprocidade. Que Deus ilumine seus caminhos e que a vida lhe reserve encontros, oportunidades e momentos verdadeiramente felizes.\n\nCom carinho,\nDiogo. ♡"
+          ></p>
+
+          <span class="letter-sign">Com carinho, Diogo ♡</span>
+        </div>
+
+        <button id="writeLetter" class="write-button" type="button">
+          LER A CARTA <span>↗</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ENCERRAMENTO -->
+    <section class="final-section" id="final">
+      <div class="final-ornament">✳</div>
+
+      <div class="final-content reveal">
+        <span class="eyebrow">UM ÚLTIMO DESEJO</span>
+
+        <h2>
+          Que a vida seja<br>
+          <em>bonita com você.</em>
+        </h2>
+
+        <p>
+          Elaine, que você continue descobrindo sua força,
+          reconhecendo seu valor e encontrando beleza nos pequenos instantes.
+          Que nunca faltem fé, saúde, amizades sinceras, sonhos e motivos para sorrir.
+        </p>
+
+        <div class="final-heart">♡</div>
+        <span class="final-signature">Com carinho, Diogo.</span>
+
+        <button id="heartRain" type="button" class="final-button">
+          RECEBER MAIS UM CARINHO ✧
+        </button>
+      </div>
+
+      <footer>
+        FEITO COM DELICADEZA, ADMIRAÇÃO E CARINHO <span>♡</span>
+      </footer>
+    </section>
+  </main>
+
+  <!-- JANELA DOS BILHETES -->
+  <div
+    class="message-modal"
+    id="messageModal"
+    aria-hidden="true"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+  >
+    <div class="modal-backdrop" data-close></div>
+
+    <div class="modal-card">
+      <button
+        class="modal-close"
+        data-close
+        type="button"
+        aria-label="Fechar"
+      >×</button>
+
+      <span class="modal-flower">✳</span>
+      <span class="eyebrow">UM BILHETE PARA VOCÊ</span>
+      <h2 id="modalTitle"></h2>
+      <p id="modalMessage"></p>
+
+      <button class="modal-ok" data-close type="button">
+        GUARDAR COM CARINHO ♡
+      </button>
+    </div>
+  </div>
+
+  <button
+    class="back-top"
+    id="backTop"
+    type="button"
+    aria-label="Voltar ao início"
+  >↑</button>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    ♡ Um carinho enviado para você!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

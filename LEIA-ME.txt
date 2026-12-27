@@ -1,0 +1,24 @@
+PROJETO: UM JARDIM PARA ELAINE
+
+COMO ABRIR
+1. Extraia a pasta "para-elaine" do arquivo ZIP.
+2. Coloque sua música dentro da pasta "musica".
+3. O nome do arquivo precisa ser exatamente: musica.mp3
+4. Abra o arquivo index.html no navegador.
+
+ESTRUTURA
+para-elaine/
+  index.html
+  style.css
+  script.js
+  LEIA-ME.txt
+  musica/
+    musica.mp3  <- coloque sua música aqui
+
+IMPORTANTE SOBRE A MÚSICA
+O site está configurado para repetir a música sem parar (loop). Por segurança, navegadores modernos bloqueiam autoplay com som antes de uma interação. Por isso, a reprodução começa quando a pessoa clica em "Abrir minha surpresa" e continua em loop até ser pausada.
+
+PERSONALIZAÇÃO
+- Textos e seções: index.html
+- Cores, layout e animações: style.css
+- Interações, corações, estrelas e música: script.js
